@@ -1,6 +1,13 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "DILZZ",
+  "packageName": "com.web2apk.dilzz3j16",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "camera",
+    "location",
+    "file_manager",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
